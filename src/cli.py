@@ -7,7 +7,8 @@ from src.processing.form_report import REPORT_REGISTRY
 
 
 def parse_args():
-    parser = argparse.ArgumentParser(description="Developer performance report generator")
+    parser = argparse.ArgumentParser(
+        description="Developer performance report generator")
 
     parser.add_argument("--files", nargs="+", required=True,
                         help="One or more CSV input files")
@@ -22,7 +23,8 @@ def main():
 
     if args.report not in REPORT_REGISTRY:
         print(f"Unknown report '{args.report}'", file=sys.stderr)
-        print(f"Available reports: {', '.join(REPORT_REGISTRY.keys())}", file=sys.stderr)
+        print(f"Available reports: {', '.join(REPORT_REGISTRY.keys())}",
+              file=sys.stderr)
         return 1
 
     employees = DataProcessor.combine_files(args.files)
@@ -34,7 +36,8 @@ def main():
         for r in reports
     ]
 
-    print(tabulate(table, headers=["Position", "Avg Performance"], tablefmt="github"))
+    print(tabulate(table,
+                   headers=["Position", "Avg Performance"], tablefmt="github"))
 
     return 0
 

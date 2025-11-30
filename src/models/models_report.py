@@ -5,4 +5,4 @@ import dataclasses
 class Report:
     title: str
     position: str
-    performance_summary: float
+    performance_summary: float 

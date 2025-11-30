@@ -6,7 +6,8 @@
 ## Установка и запуск
 
 1. Клонировать репозиторий:
-
+git clone https://github.com/MooNMaN304/TestTask
+cd TestTask
 2. Создать и активировать виртуальное окружение:
 python -m venv venv
 3. Установить приложение (использует pyproject.toml):

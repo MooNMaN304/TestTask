@@ -7,7 +7,7 @@ class ReportBuilder:
 
     @staticmethod
     def performance_report(employees: list[Employee]) -> list[Report]:
-        """Генерирует список Report: по позиции → средняя производительность."""
+        """Генерирует список Report: по средней производительности."""
         totals: dict[str, float] = defaultdict(float)
         counts: dict[str, int] = defaultdict(int)
 
