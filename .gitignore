@@ -1,0 +1,17 @@
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Виртуальное окружение
+venv/
+
+# Кеш pytest
+.pytest_cache/
+
+# Файлы покрытия
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
